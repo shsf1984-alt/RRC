@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.pdb
+*.obj
+*.exe
+*.dll
+*.sys
+imgui.ini
+
+# ImGui
+imgui/*.o
